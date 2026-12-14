@@ -1,0 +1,5 @@
+<plugin id="vpskill.draw" name="VP Skill Draw" description="Draws UML diagrams from a text description" provider="vp skill" class="vpskill.draw.DrawPlugin">
+	<runtime>
+		<library path="classes" relativePath="true"/>
+	</runtime>
+</plugin>
